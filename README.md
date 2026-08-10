@@ -1,4 +1,4 @@
-# Vila
+# VillaCollab
 
 > Plataforma colaborativa de e-commerce desenvolvida para conectar pequenos e médios comerciantes em um único ambiente digital.
 
