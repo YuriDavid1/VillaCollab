@@ -156,26 +156,12 @@ git clone https://github.com/SEU-USUARIO/vila.git
 cd vila
 ```
 
-### Front-end
-
 ```bash
-cd frontend
 
 npm install
 
 npm run dev
 ```
-
-### Back-end
-
-```bash
-cd backend
-
-npm install
-
-npm run dev
-```
-
 ---
 
 ## Testes
