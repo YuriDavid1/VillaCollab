@@ -1,4 +1,4 @@
-# Vila
+# VillaCollab
 
 > Plataforma colaborativa de e-commerce desenvolvida para conectar pequenos e médios comerciantes em um único ambiente digital.
 
@@ -156,26 +156,12 @@ git clone https://github.com/SEU-USUARIO/vila.git
 cd vila
 ```
 
-### Front-end
-
 ```bash
-cd frontend
 
 npm install
 
 npm run dev
 ```
-
-### Back-end
-
-```bash
-cd backend
-
-npm install
-
-npm run dev
-```
-
 ---
 
 ## Testes
